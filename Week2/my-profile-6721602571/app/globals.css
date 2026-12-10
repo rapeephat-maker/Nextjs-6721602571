@@ -1,0 +1,102 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Kanit', sans-serif;
+  background-color: #F7F6F0;
+  color: #292D29;
+}
+
+.header {
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid #E4E4DC;
+}
+
+.header-title {
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #1E3B2F;
+}
+
+.profile-image {
+  width: 350px;
+  
+  background: #FFFFFF;
+  border: 1px solid #D8DED3;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(30, 59, 47, 0.08);
+}
+
+.profile-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.profile-info {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #1E3B2F;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+
+}
+
+.main {
+  max-width: 1000px;
+  min-height: 650px;
+  margin: 40px auto;
+  padding: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+}
+
+.Skill>span {
+
+  color: #1E3B2F;
+  font-size: 20px;
+  letter-spacing: 2px;
+
+
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 12px;
+}
+
+.tags p {
+  border: 1px solid #D8DED3;
+  border-radius: 30px;
+  padding: 6px 15px;
+  color: #49634F;
+  font-size: 12px;
+}
+
+.footer {
+  border-top: 1px solid #E4E4DC;
+  padding: 25px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #999C94;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
