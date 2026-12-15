@@ -150,7 +150,7 @@ body {
 
 .product-id {
   color: var(--muted);
-  font-size: 12px !important;
+  font-size: 12px ;
 }
 
 .product-name {
