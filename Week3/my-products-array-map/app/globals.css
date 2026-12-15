@@ -178,24 +178,3 @@ body {
   color: var(--muted);
   font-size: 12px;
 }
-
-/* Responsive */
-
-@media (max-width: 768px) {
-  .container {
-    padding: 30px 16px;
-  }
-
-  .summary {
-    gap: 25px;
-    flex-wrap: wrap;
-  }
-
-  .summary-item {
-    gap: 8px;
-  }
-
-  .section-heading h3 {
-    font-size: 18px;
-  }
-}
